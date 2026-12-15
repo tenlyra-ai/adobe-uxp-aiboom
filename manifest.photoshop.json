@@ -1,0 +1,53 @@
+{
+  "id": "ai.aiboom.uxp.photoshop",
+  "name": "aiboom AI Studio (Photoshop)",
+  "version": "1.0.0",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": {
+    "app": "PS",
+    "minVersion": "24.4.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "aiboomStudioPanel",
+      "label": {
+        "default": "aiboom AI Studio"
+      },
+      "minimumSize": {
+        "width": 300,
+        "height": 480
+      },
+      "maximumSize": {
+        "width": 840,
+        "height": 1440
+      },
+      "preferredDockedSize": {
+        "width": 340,
+        "height": 680
+      },
+      "preferredFloatingSize": {
+        "width": 380,
+        "height": 740
+      }
+    }
+  ],
+  "requiredPermissions": {
+    "localFileSystem": "request",
+    "launchProcess": {
+      "schemes": [
+        "https"
+      ],
+      "extensions": []
+    },
+    "network": {
+      "domains": [
+        "https://aiboom.ai",
+        "https://getaireels.com",
+        "https://media.getaireels.com"
+      ]
+    }
+  },
+  "icons": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "adobe-uxp-aiboom",
+  "version": "1.0.0",
+  "description": "Adobe UXP v5 plugin for Premiere Pro (25.6+) and Photoshop (24.4+) — quote-confirmed B-roll video, 2K images, and Suno V6 music via aiboom MCP (billed in confirmed MCP credits; Web Club $9/mo API+20% on aiboom.ai).",
+  "main": "main.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://aiboom.ai"
+}

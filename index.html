@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>aiboom AI Studio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f5f7fa;
+      --border: #d8dee6;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #111827;
+      --accent-fg: #ffffff;
+      --ok: #047857;
+      --err: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e1e1e;
+        --surface: #2a2a2a;
+        --border: #3d3d3d;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #3b82f6;
+        --accent-fg: #ffffff;
+        --ok: #34d399;
+        --err: #f87171;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 12px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; }
+    .badge {
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+    .tab {
+      flex: 1;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      text-align: center;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    label { display: block; font-weight: 600; margin-bottom: 4px; font-size: 12px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    textarea { min-height: 70px; resize: vertical; }
+    .row { display: flex; gap: 8px; }
+    .row > div { flex: 1; }
+    button.primary {
+      width: 100%;
+      padding: 8px 10px;
+      border: none;
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    button.secondary {
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .muted { color: var(--muted); font-size: 11px; }
+    .status { font-size: 12px; margin-top: 6px; word-break: break-word; }
+    .status.ok { color: var(--ok); }
+    .status.err { color: var(--err); }
+    .quote-box {
+      padding: 8px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px dashed var(--border);
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+    .file-list { margin: 6px 0 0; padding-left: 16px; font-size: 12px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="brand">aiboom AI Studio</span>
+    <span class="badge">9 Curated MCP Models</span>
+  </div>
+
+  <div class="card">
+    <label for="tokenInput">Personal aiboom MCP Token</label>
+    <div class="row">
+      <div style="flex: 2">
+        <input id="tokenInput" type="password" placeholder="mcp_..." autocomplete="off" />
+      </div>
+      <div>
+        <button id="saveTokenBtn" class="secondary" style="width:100%">Save</button>
+      </div>
+    </div>
+    <div class="row">
+      <div><button id="getTokenBtn" class="secondary" style="width:100%">Get Free Token (45 cr)</button></div>
+      <div><button id="chooseFolderBtn" class="secondary" style="width:100%">Choose Output Folder</button></div>
+    </div>
+    <div id="folderLabel" class="muted" style="margin-top:6px;">Output folder: not selected</div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-kind="video">Video B-Roll</button>
+    <button class="tab" data-kind="image">2K Image</button>
+    <button class="tab" data-kind="audio">Suno V6 Music</button>
+  </div>
+
+  <div class="card">
+    <label for="modelSelect">Model</label>
+    <select id="modelSelect"></select>
+
+    <div id="videoOptions" class="row">
+      <div>
+        <label for="secondsInput">Duration (s)</label>
+        <input id="secondsInput" type="number" min="5" max="15" value="5" />
+      </div>
+      <div>
+        <label for="resolutionSelect">Resolution</label>
+        <select id="resolutionSelect"></select>
+      </div>
+    </div>
+
+    <div id="aspectWrap">
+      <label for="aspectSelect">Aspect Ratio</label>
+      <select id="aspectSelect"></select>
+    </div>
+
+    <div id="refUrlWrap">
+      <label for="refUrlInput">Optional Reference Photo URL (public https://)</label>
+      <input id="refUrlInput" type="url" placeholder="https://..." />
+    </div>
+
+    <label for="promptInput">Prompt</label>
+    <textarea id="promptInput" placeholder="Describe the B-roll shot, 2K frame, or Suno V6 soundtrack..."></textarea>
+
+    <div id="quoteBox" class="quote-box hidden"></div>
+
+    <div class="row">
+      <div><button id="quoteBtn" class="secondary" style="width:100%">1. Get Exact Quote</button></div>
+      <div><button id="generateBtn" class="primary" disabled>2. Confirm &amp; Generate</button></div>
+    </div>
+
+    <div id="statusBox" class="status muted">Ready. Click "1. Get Exact Quote" to preview exact MCP credits before generating.</div>
+    <ul id="savedFilesList" class="file-list"></ul>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
