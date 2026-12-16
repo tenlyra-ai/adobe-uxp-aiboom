@@ -6,15 +6,15 @@ Generate AI B-roll video clips, 2K images, and Suno V6 music tracks directly ins
 
 | Workflow | Model | Valid Duration | Web Club Reference (`aiboom.ai/prices.json`) |
 |---|---|---|---|
-| Video B-Roll | **Vivix W1.2** (`720p`/`1080p`/`2k`) | `5–15s` | `$0.06` / `$0.12` / `$0.18` (5s) |
-| Video B-Roll | **Kling 4.5 Preview** (`480p`/`1080p`) | `3–45s` | `$0.29` / `$1.18` (5s) |
-| Video B-Roll | **HappyWan** (`480p`/`720p`/`1080p`) | `2–45s` | `$0.30` / `$0.60` / `$1.20` (5s) |
-| Video B-Roll | **MAGI-2** (`1080p`) | `4–30s` | `$0.53` (5s) |
-| 2K Image | **Nano Banana 3** / **Nano Banana Pro** | — | `$0.076` / `$0.11` |
-| 2K Image | **Seedream 5.5** / **FLUX 3.1** | — | `$0.038` / `$0.072` |
-| Music | **Suno V6** (2 full MP3 tracks) | — | `$0.072` |
+| Video B-Roll | **Vivix W1.2** (`720p`/`1080p`/`2k`) | `5–15s` | `$0.068` / `$0.14` / `$0.20` (5s) |
+| Video B-Roll | **Kling 4.5 Preview** (`480p`/`1080p`) | `3–45s` | `$0.33` / `$1.33` (5s) |
+| Video B-Roll | **HappyWan** (`480p`/`720p`/`1080p`) | `2–45s` | `$0.34` / `$0.68` / `$1.35` (5s) |
+| Video B-Roll | **MAGI-2** (`1080p`) | `4–30s` | `$0.59` (5s) |
+| 2K Image | **Nano Banana 3** / **Nano Banana Pro** | — | `$0.085` / `$0.12` |
+| 2K Image | **Seedream 5.5** / **FLUX 3.1** | — | `$0.043` / `$0.081` |
+| Music | **Suno V6** (2 full MP3 tracks) | — | `$0.081` |
 
-> **Billing note:** MCP tool calls (`source: 'mcp'`) charge your aiboom credit balance. The panel enforces a mandatory **two-step confirmation**: click **1. Get Exact Quote** to see the exact server-signed credit amount (`quote.credits`) before **2. Confirm & Generate** unlocks. Web Wholesale Club (`$9/mo`, `API × 1.20`) USD rates apply on [aiboom.ai](https://aiboom.ai/?utm_source=adobe&utm_medium=uxp).
+> **Billing note:** MCP tool calls (`source: 'mcp'`) charge your aiboom credit balance. The panel enforces a mandatory **two-step confirmation**: click **1. Get Exact Quote** to see the exact server-signed credit amount (`quote.credits`) before **2. Confirm & Generate** unlocks. Web Wholesale Club (`$9/mo`, 60–80% off retail) USD rates apply on [aiboom.ai](https://aiboom.ai/?utm_source=adobe&utm_medium=uxp).
 
 ## Separate Packaging for Premiere Pro & Photoshop (Adobe UDT Requirement)
 

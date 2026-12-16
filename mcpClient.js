@@ -32,19 +32,19 @@ const DEFAULT_DOWNLOAD_TIMEOUT_MS = 180_000;
 
 const UXP_MODELS = Object.freeze({
   video: [
-    { id: 'vivix_w12', name: 'Vivix W1.2', clubLabel: '5-15s · Web Club $0.06/5s', defaultSeconds: 5, minSeconds: 5, maxSeconds: 15, resolutions: ['720p', '1080p', '2k'], defaultResolution: '720p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4'], maxRefs: 5 },
-    { id: 'kling45', name: 'Kling 4.5 Preview', clubLabel: '3-45s · Web Club $0.29/5s 480p', defaultSeconds: 5, minSeconds: 3, maxSeconds: 45, resolutions: ['480p', '1080p'], defaultResolution: '480p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 2 },
-    { id: 'happywan', name: 'HappyWan', clubLabel: '2-45s · Web Club $0.30-$1.20/5s', defaultSeconds: 5, minSeconds: 2, maxSeconds: 45, resolutions: ['480p', '720p', '1080p'], defaultResolution: '720p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 4 },
-    { id: 'magi2', name: 'MAGI-2', clubLabel: '4-30s · Web Club $0.53/5s 1080p', defaultSeconds: 5, minSeconds: 4, maxSeconds: 30, resolutions: ['1080p'], defaultResolution: '1080p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 4 },
+    { id: 'vivix_w12', name: 'Vivix W1.2', clubLabel: '5-15s · Web Club $0.068/5s', defaultSeconds: 5, minSeconds: 5, maxSeconds: 15, resolutions: ['720p', '1080p', '2k'], defaultResolution: '720p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4'], maxRefs: 5 },
+    { id: 'kling45', name: 'Kling 4.5 Preview', clubLabel: '3-45s · Web Club $0.33/5s 480p', defaultSeconds: 5, minSeconds: 3, maxSeconds: 45, resolutions: ['480p', '1080p'], defaultResolution: '480p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 2 },
+    { id: 'happywan', name: 'HappyWan', clubLabel: '2-45s · Web Club $0.34-$1.35/5s', defaultSeconds: 5, minSeconds: 2, maxSeconds: 45, resolutions: ['480p', '720p', '1080p'], defaultResolution: '720p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 4 },
+    { id: 'magi2', name: 'MAGI-2', clubLabel: '4-30s · Web Club $0.59/5s 1080p', defaultSeconds: 5, minSeconds: 4, maxSeconds: 30, resolutions: ['1080p'], defaultResolution: '1080p', aspects: ['16:9', '9:16', '1:1', '4:3', '3:4', '21:9'], maxRefs: 4 },
   ],
   image: [
-    { id: 'nano_banana_3', name: 'Nano Banana 3 (2K)', clubLabel: 'Web Club $0.076', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
-    { id: 'nano_banana_pro', name: 'Nano Banana Pro (2K)', clubLabel: 'Web Club $0.11', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
-    { id: 'seedream_55', name: 'Seedream 5.5 (2K)', clubLabel: 'Web Club $0.038', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
-    { id: 'flux31', name: 'FLUX 3.1 (2K)', clubLabel: 'Web Club $0.072', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 10 },
+    { id: 'nano_banana_3', name: 'Nano Banana 3 (2K)', clubLabel: 'Web Club $0.085', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
+    { id: 'nano_banana_pro', name: 'Nano Banana Pro (2K)', clubLabel: 'Web Club $0.12', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
+    { id: 'seedream_55', name: 'Seedream 5.5 (2K)', clubLabel: 'Web Club $0.043', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 4 },
+    { id: 'flux31', name: 'FLUX 3.1 (2K)', clubLabel: 'Web Club $0.081', aspects: ['16:9', '9:16', '1:1', '3:4', '4:5'], maxRefs: 10 },
   ],
   audio: [
-    { id: 'suno-v6', name: 'Suno V6 (2 Tracks)', clubLabel: 'Web Club $0.072 / 2 tracks', aspects: [], maxRefs: 0 },
+    { id: 'suno-v6', name: 'Suno V6 (2 Tracks)', clubLabel: 'Web Club $0.081 / 2 tracks', aspects: [], maxRefs: 0 },
   ],
 });
 

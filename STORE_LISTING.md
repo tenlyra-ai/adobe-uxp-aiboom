@@ -26,7 +26,7 @@ Generate Kling 4.5, HappyWan & Vivix B-roll, 2K Nano Banana images, and Suno V6 
 ### Transparent Pricing & Full Web Studio
 - **Free Signup:** `45` one-time starter credits after Google, Apple, or Telegram sign-in at `aiboom.ai`.
 - **MCP Credit Billing (Inside Adobe):** Billed transparently from your aiboom credit balance using the exact confirmed credit quote.
-- **Web Wholesale Club (`$9/mo` or `$69/yr` on `aiboom.ai`):** Unlocks all 59 models on the web studio at direct `API × 1.20` (e.g., Vivix W1.2 from `$0.06/5s`, Kling 4.5 from `$0.29/5s 480p`, Suno V6 `$0.072/2 tracks`) vs Higgsfield Starter (`$19/mo`) / Plus (`$59/mo`).
+- **Web Wholesale Club (`$9/mo` or `$69/yr` on `aiboom.ai`):** Unlocks all 59 models on the web studio at Wholesale Club pricing (60–80% off retail — e.g., Vivix W1.2 from `$0.068/5s`, Kling 4.5 from `$0.33/5s 480p`, Suno V6 `$0.081/2 tracks`) vs Higgsfield Starter (`$19/mo`) / Plus (`$59/mo`).
 
 ## Keywords
 `AI video`, `B-roll`, `Kling 4.5`, `HappyWan`, `Vivix`, `Suno V6`, `Nano Banana 3`, `FLUX`, `generative video`, `Premiere Pro AI`, `Photoshop AI`, `soundtrack generator`
