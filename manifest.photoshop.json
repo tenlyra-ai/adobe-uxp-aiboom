@@ -1,7 +1,7 @@
 {
-  "id": "ai.aiboom.uxp.photoshop",
+  "id": "0eb8a251",
   "name": "aiboom AI Studio (Photoshop)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "index.html",
   "manifestVersion": 5,
   "host": {
@@ -30,7 +30,16 @@
       "preferredFloatingSize": {
         "width": 380,
         "height": 740
-      }
+      },
+      "icons": [
+        {
+          "width": 23,
+          "height": 23,
+          "path": "icons/icon-23.png",
+          "scale": [1, 2],
+          "theme": ["darkest", "dark", "medium", "lightest", "light", "all"]
+        }
+      ]
     }
   ],
   "requiredPermissions": {
@@ -49,5 +58,14 @@
       ]
     }
   },
-  "icons": []
+  "icons": [
+    {
+      "width": 48,
+      "height": 48,
+      "path": "icons/icon-48.png",
+      "scale": [1, 2],
+      "theme": ["darkest", "dark", "medium", "lightest", "light", "all"],
+      "species": ["pluginList"]
+    }
+  ]
 }
