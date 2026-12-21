@@ -22,11 +22,15 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 describe('adobe-uxp-aiboom manifests, security & host compatibility', () => {
-  it('ships separate single-host Adobe UXP v5 manifests for Premiere Pro 25.6+ and Photoshop 24.4+ without wildcard R2 domains', () => {
+  it('ships separate single-host Adobe UXP v5 manifests with Exchange plugin IDs, icons, and Premiere Pro 25.6+ / Photoshop 24.4+ compatibility', () => {
     const pr = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8'));
+    assert.equal(pr.id, '8bfb105c');
+    assert.equal(pr.version, '1.0.1');
     assert.equal(pr.manifestVersion, 5);
     assert.equal(pr.host.app, 'premierepro');
     assert.equal(pr.host.minVersion, '25.6.0');
+    assert.ok(Array.isArray(pr.icons) && pr.icons.length > 0);
+    assert.ok(Array.isArray(pr.entrypoints[0].icons) && pr.entrypoints[0].icons.length > 0);
     assert.equal(pr.requiredPermissions.localFileSystem, 'request');
     assert.deepEqual(pr.requiredPermissions.network.domains, [
       'https://aiboom.ai',
@@ -35,9 +39,17 @@ describe('adobe-uxp-aiboom manifests, security & host compatibility', () => {
     ]);
 
     const ps = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.photoshop.json'), 'utf8'));
+    assert.equal(ps.id, '0eb8a251');
+    assert.equal(ps.version, '1.0.1');
     assert.equal(ps.manifestVersion, 5);
     assert.equal(ps.host.app, 'PS');
     assert.equal(ps.host.minVersion, '24.4.0');
+    assert.ok(Array.isArray(ps.icons) && ps.icons.length > 0);
+    assert.ok(Array.isArray(ps.entrypoints[0].icons) && ps.entrypoints[0].icons.length > 0);
+
+    for (const icon of ['icons/icon-23.png', 'icons/icon-23@2x.png', 'icons/icon-48.png', 'icons/icon-48@2x.png']) {
+      assert.ok(fs.existsSync(path.join(ROOT, icon)), `missing icon ${icon}`);
+    }
   });
 
   it('validates positive credits strictly, decodes token bytes without TextDecoder, uses insertBefore, and keeps #token private', async () => {
